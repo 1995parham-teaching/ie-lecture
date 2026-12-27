@@ -65,6 +65,7 @@ rest depend on the term.
 - **9** — Web Application Architectures
 - **10** — Virtualization
 - **11** — Web Security (2 sessions)
+- **12** — AI in Backend Development (1 session)
 
 The TA sessions cover git, an HTTP client, HTML/CSS, JavaScript and React,
 back-end development, and Docker.

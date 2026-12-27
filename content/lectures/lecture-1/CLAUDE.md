@@ -64,13 +64,13 @@ to invent on their behalf.
 
 ## Two things that must stay in step
 
-**The ten questions and the "Who Answers What" table.** Every question maps to a
+**The eleven questions and the "Who Answers What" table.** Every question maps to a
 lecture that exists; that is the whole point of the pair. Q9 used to be "How does
 Gmail offline work?", which no lecture answered — it is now the deployment
-question, and Q10 is security. If you add or drop a lecture, fix both slides.
+question, Q10 is security and Q11 is AI-assisted development. If you add or drop a lecture, fix both slides.
 
 **The syllabus list, the README, and the home page.** All three now agree:
-lectures 1–7 and 9–11 are taught in class, 8 (CGI) and the unnumbered decks are
+lectures 1–7 and 9–12 are taught in class, 8 (CGI) and the unnumbered decks are
 extra material on the site. The "Also on the Site, Not in Class" slide is what
 keeps lecture 8 honest — it is in the repo, so it is acknowledged, but it is not
 claimed as a session.
@@ -87,7 +87,7 @@ Hand-written SVGs in `img/`, drawn for the league background (see the root
 
 - `course-map.svg` puts each lecture number where it acts: 3/4/5 in the
   browser, 2 and 6 on the wire, 7 and 9 on the server, 10 around the server,
-  11 around everything. The numbers and colours match the "Who Answers What"
+  11 around everything, 12 below it (how it all gets built). The numbers and colours match the "Who Answers What"
   table next to it — **a third thing to keep in step** when a lecture is added
   or dropped.
 - `Where Each Lecture Lives` was added at the **end** of the questions stack so
