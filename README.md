@@ -1,81 +1,91 @@
-<h1 align="center"> Internet Engineering Lecture </h1>
+# ie-lecture
 
 <p align="center">
-  <img alt="banner" src="./.github/assets/banner.jpg" height="200px" />
-  <br />
-  <img alt="GitHub Workflow Status" src="https://img.shields.io/github/actions/workflow/status/1995parham-teaching/ie-lecture/github-pages.yml?logo=github&style=for-the-badge">
-  <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/1995parham-teaching/ie-lecture?logo=github&style=for-the-badge">
+  <img src=".github/assets/banner.webp" alt="ie-lecture: a panda connects a server to a web page" width="880">
 </p>
 
-## Introduction
+<p align="center">
+  <a href="https://teaching.1995parham.me/ie-lecture/"><img src="https://img.shields.io/badge/course_site-open-22d3ee?style=flat-square" alt="course site"></a>
+  <a href="https://github.com/1995parham-teaching/ie-lecture/actions/workflows/github-pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/1995parham-teaching/ie-lecture/github-pages.yml?branch=main&style=flat-square&label=pages" alt="pages"></a>
+  <a href="https://github.com/1995parham-teaching/ie-lecture/actions/workflows/format.yml"><img src="https://img.shields.io/github/actions/workflow/status/1995parham-teaching/ie-lecture/format.yml?branch=main&style=flat-square&label=format" alt="format"></a>
+  <a href="https://github.com/1995parham-teaching/ie-lecture"><img src="https://img.shields.io/github/stars/1995parham-teaching/ie-lecture?style=flat-square&color=f97316" alt="stars"></a>
+</p>
 
-Web programming course contains material from Back-End to Front-End development.
-This is technological course, so its materials may be deprecated soon, or they may be related only to specific technologies.
-I am trying my best to keep these materials updated but feel free to change or update them using PRs.
+The slides of the **Internet Engineering** course, from the first HTTP request to a back end in a container. They run in the browser, and you can read all of them on the [course site](https://teaching.1995parham.me/ie-lecture/).
 
-Corequisites:
+- 🌐 **The whole path**: HTTP, HTML, CSS, JavaScript, back-end development, containers and security.
+- 🐹 **The back end is in Go**, and the sample code is in [go-lecture](https://github.com/1995parham-teaching/go-lecture).
+- ✍️ **Drawings instead of long text**, made for teaching in front of a class.
+- 🔄 **Still taught**: the slides were last taught in fall 2026.
 
-- Database Design
+> [!NOTE]
+> Web technology changes quickly, so a slide can be older than the tool it shows. Corrections are welcome as pull requests.
 
-Prerequisites:
+## 📚 Lectures
 
-- Introduction to Programming
-- Advance Programming
+| #   | Lecture                                                                                                            | Sessions |
+| --- | ------------------------------------------------------------------------------------------------------------------ | -------- |
+| 1   | [Introduction](https://teaching.1995parham.me/ie-lecture/lectures/lecture-1/)                                      | 1        |
+| 2   | [HTTP](https://teaching.1995parham.me/ie-lecture/lectures/lecture-2/)                                              | 4        |
+| 3   | [HTML](https://teaching.1995parham.me/ie-lecture/lectures/lecture-3/)                                              |          |
+| 4   | [CSS](https://teaching.1995parham.me/ie-lecture/lectures/lecture-4/)                                               |          |
+| 5   | [JavaScript](https://teaching.1995parham.me/ie-lecture/lectures/lecture-5/)                                        |          |
+| 6   | [JSON, Thrift and gRPC](https://teaching.1995parham.me/ie-lecture/lectures/lecture-6/)                             |          |
+| 7   | [Go Programming](https://teaching.1995parham.me/ie-lecture/lectures/lecture-7/), with an HTTP server on `net/http` | 4        |
+| 9   | [Web Application Architectures](https://teaching.1995parham.me/ie-lecture/lectures/lecture-9/)                     |          |
+| 10  | [Virtualization](https://teaching.1995parham.me/ie-lecture/lectures/lecture-10/)                                   |          |
+| 11  | [Web Security](https://teaching.1995parham.me/ie-lecture/lectures/lecture-11/)                                     | 2        |
+| 12  | [AI in Backend Development](https://teaching.1995parham.me/ie-lecture/lectures/lecture-12/)                        | 1        |
 
-## How to Run
+Where no number is given, it depends on the term. The sessions of the teaching assistants cover git, an HTTP client, HTML and CSS, JavaScript and React, back-end development, and Docker.
 
-To run these slides locally you need [Hugo](https://gohugo.io) and [NodeJS](https://nodejs.dev/en/) installed.
+<details>
+<summary>Extra decks, not taught in class</summary>
 
-```bash
-npm install
+Students wrote several of these as their course presentations.
 
-hugo server
-```
+- [CGI](https://teaching.1995parham.me/ie-lecture/lectures/lecture-8/): how servers answered requests before frameworks existed
+- [CORS](https://teaching.1995parham.me/ie-lecture/lectures/cors/), [React](https://teaching.1995parham.me/ie-lecture/lectures/react/), [Vue.js](https://teaching.1995parham.me/ie-lecture/lectures/vuejs/), [Redux](https://teaching.1995parham.me/ie-lecture/lectures/redux/) and [WebAssembly](https://teaching.1995parham.me/ie-lecture/lectures/webassembly/)
+- [MongoDB](https://teaching.1995parham.me/ie-lecture/lectures/mongodb/), [NATS](https://teaching.1995parham.me/ie-lecture/lectures/nats101/) and [Cloud Native and Kubernetes](https://teaching.1995parham.me/ie-lecture/lectures/k8s/)
+- [Presentations](https://teaching.1995parham.me/ie-lecture/lectures/lecture-42/): the rules for the optional student presentation
 
-## Taught in
+</details>
 
-- Shahid Beheshti University:
-  - Fall 2020
-  - Spring 2021
-  - Fall 2021
-- Amirkabir University
-  - Fall 2020
-  - Spring 2021
-  - Fall 2021
-  - Spring 2022
-  - Fall 2022
-  - Fall 2023
-  - Spring 2024
-  - Fall 2026
+**Before this course** you need Introduction to Programming and Advanced Programming. Take Database Design before it or at the same time.
 
-## Topics and Schedule
+## 🚀 Run the slides on your computer
 
-The numbers below are the lecture numbers used on the
-[course homepage](https://1995parham-teaching.github.io/ie-lecture/) and on the
-opening slide of lecture 1. Session counts are given where they are fixed; the
-rest depend on the term.
+You need [Node.js](https://nodejs.org) and the **extended** version of [Hugo](https://gohugo.io/installation/).
 
-- **1** — Introduction (1 session)
-- **2** — HTTP (4 sessions)
-- **3** — HTML
-- **4** — CSS
-- **5** — JavaScript
-- **6** — JSON, Thrift and gRPC
-- **7** — Go Programming (4 sessions), including an HTTP server built on `net/http` (2 sessions)
-- **9** — Web Application Architectures
-- **10** — Virtualization
-- **11** — Web Security (2 sessions)
-- **12** — AI in Backend Development (1 session)
+1. Get the slides and the packages they use:
 
-The TA sessions cover git, an HTTP client, HTML/CSS, JavaScript and React,
-back-end development, and Docker.
+   ```bash
+   git clone https://github.com/1995parham-teaching/ie-lecture
+   cd ie-lecture
+   npm install
+   ```
 
-### Extra decks
+2. Start the site, and open the address that Hugo prints:
 
-Published on the site but not taught in class. Several were written by students
-as course presentations.
+   ```bash
+   hugo server
+   ```
 
-- **8** — CGI, how servers answered requests before frameworks existed
-- CORS · React · Vue.js · Redux · WebAssembly
-- MongoDB · NATS101 · Cloud Native and Kubernetes
-- **42** — Presentations, the rules for the optional student presentation
+Each lecture is one file, `content/lectures/<name>/index.html`. Run `npx prettier --write <file>` after a change, because the workflow checks the format.
+
+## 🎓 Taught at
+
+| University                         | Terms                                                                                        |
+| ---------------------------------- | -------------------------------------------------------------------------------------------- |
+| Amirkabir University of Technology | Fall 2020, Spring 2021, Fall 2021, Spring 2022, Fall 2022, Fall 2023, Spring 2024, Fall 2026 |
+| Shahid Beheshti University         | Fall 2020, Spring 2021, Fall 2021                                                            |
+
+## 🔗 Related
+
+- [ie-assignments](https://github.com/1995parham-teaching/ie-assignments): the assignments of the course
+- [fandogh](https://github.com/1995parham-teaching/fandogh) and [students-fall-2023](https://github.com/1995parham-teaching/students-fall-2023): complete back ends in Go to read after lecture 7
+- [k1s](https://github.com/1995parham-teaching/k1s): a first program on Kubernetes
+
+## License
+
+[GPL-3.0](LICENSE). The illustration in the banner was made with an image model.

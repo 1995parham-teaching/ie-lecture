@@ -13,7 +13,7 @@ npm install          # or: just install
 hugo server          # or: just dev
 ```
 
-Requires **Hugo 0.165.0 extended** (pinned in `.github/workflows/github-pages.yml`)
+Requires **Hugo 0.166.0 extended** (pinned in `.github/workflows/github-pages.yml`)
 and Node. The macOS extended build ships only as a `.pkg` — there is no tarball,
 so `xar`/`cpio` it open if you need a throwaway copy rather than a system install.
 
